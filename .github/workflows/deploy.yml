@@ -30,7 +30,7 @@ jobs:
         with:
           resume_file: README.md
           output_dir: public
-          template: modern
+          template: jake
           accent_color: '#2563eb'
           font: inter
           versioning: 'true'
